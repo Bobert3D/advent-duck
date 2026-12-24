@@ -19,6 +19,10 @@ bom!
 | U2 | SN74LV1T34DBV | Digikey | `296-37176-1-ND` | 1 | $0.49 | $0.49 |
 | C1-C8 | Capacitor 100nF | Digikey | `311-1140-1-ND` | 8 | $0.18 | $1.44 |
 | Q1 | Phototransistor | Digikey | `1080-1386-1-ND` | 1 | $0.34 | $0.34 |
+| PCB| PCB| JLCPCB| ~| 1| $3.20| $3.20|
+
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/6d5edb23-5a06-402a-9a1a-3f083837d869" />
+
 
 **Summary:** 9 unique parts • 25 total components • **$14.62** estimated material cost
 
