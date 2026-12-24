@@ -8,4 +8,4 @@ R7,Resistor 330 Ohms,Digikey,311-330CRCT-ND,1,item,1,0,0%,1,0.1,0.1
 U2,SN74LV1T34DBV,Digikey,296-37176-1-ND,1,item,1,0,0%,1,0.49,0.49
 C1-C8,Capacitor 100nF,Digikey,311-1140-1-ND,8,item,8,0,0%,8,0.18,1.44
 Q1,Phototransistor,Digikey,1080-1386-1-ND,1,item,1,0,0%,1,0.34,0.34
-PCB,PCB,JLCPCB,~,item,1,0,~,3.20,3.20
+PCB,PCB,JLCPCB,~,item,1,0,~,~,3.20,3.20
